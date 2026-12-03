@@ -58,9 +58,13 @@ static AppDelegate* _app = nil;
         return;
     }
     UIOpenURLContext* urlContext = URLContexts.allObjects.firstObject;
-    NSURL* url = urlContext.URL; // cl:///(charge|nocharge)(/exit)
+    NSURL* url = urlContext.URL; // cl:///(launch|charge|nocharge)(/exit)
     for (NSString* cmd in url.pathComponents) {
-        if ([cmd isEqualToString:@"charge"]) {
+        if ([cmd isEqualToString:@"launch"]) {
+            if (!localPortOpen(GSERV_PORT)) {
+                daemonRun(nil);
+            }
+        } else if ([cmd isEqualToString:@"charge"]) {
             daemonRun(@[@"set_charge", @"1"]);
         } else if ([cmd isEqualToString:@"nocharge"]) {
             daemonRun(@[@"set_charge", @"0"]);

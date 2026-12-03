@@ -259,6 +259,9 @@ sign_app() {
   # Keep dedicated entitlements for each executable.
   ldid -S"$APP_ENT" "$APP_PATH/ChargeLimiter"
   ldid -S"$DAEMON_ENT" "$APP_PATH/ChargeLimiterDaemon"
+  WIDGET_BIN="$APP_PATH/PlugIns/ChargeLimiterWidget.appex/ChargeLimiterWidget"
+  [ -f "$WIDGET_BIN" ] || { echo "[ERR] Missing widget binary: $WIDGET_BIN" >&2; exit 1; }
+  ldid -S"$APP_ENT" "$WIDGET_BIN"
   rm -rf "$APP_PATH/_CodeSignature"
 }
 
@@ -268,6 +271,8 @@ sign_roothide_app() {
   sign_app "$APP_PATH" "$APP_ENT_JB"
   ldid -M "-S$ROOTHIDE_MERGE_ENT" "$APP_PATH/ChargeLimiter"
   ldid -M "-S$ROOTHIDE_MERGE_ENT" "$APP_PATH/ChargeLimiterDaemon"
+  WIDGET_BIN="$APP_PATH/PlugIns/ChargeLimiterWidget.appex/ChargeLimiterWidget"
+  ldid -M "-S$ROOTHIDE_MERGE_ENT" "$WIDGET_BIN"
   rm -rf "$APP_PATH/_CodeSignature"
 }
 
@@ -302,6 +307,9 @@ strip_app() {
   APP_PATH="$1"
   xcrun strip -S -x "$APP_PATH/ChargeLimiter"
   xcrun strip -S -x "$APP_PATH/ChargeLimiterDaemon"
+  WIDGET_BIN="$APP_PATH/PlugIns/ChargeLimiterWidget.appex/ChargeLimiterWidget"
+  [ -f "$WIDGET_BIN" ] || { echo "[ERR] Missing widget binary: $WIDGET_BIN" >&2; exit 1; }
+  xcrun strip -S -x "$WIDGET_BIN"
 }
 
 list_rpaths() {

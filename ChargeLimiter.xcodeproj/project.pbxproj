@@ -127,7 +127,51 @@
 		7B1EF274758B44B8B1FF08DA /* CLSimpleHTTPServer.m in Sources */ = {isa = PBXBuildFile; fileRef = A720B9A72F2F0C0B008B9C91 /* CLSimpleHTTPServer.m */; };
 		0264AFCEDE3A4DA3A108C0B4 /* CLSimpleHTTPServer.m in Sources */ = {isa = PBXBuildFile; fileRef = A720B9A72F2F0C0B008B9C91 /* CLSimpleHTTPServer.m */; };
 		876448EE6523421DA13762B6 /* CLLocalization.m in Sources */ = {isa = PBXBuildFile; fileRef = A7FF00012F6D000100000001 /* CLLocalization.m */; };
+		C1A700000000000000000001 /* ChargeLimiterWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1A700000000000000000011 /* ChargeLimiterWidget.swift */; };
+		C1A700000000000000000002 /* CLWidgetBattery.m in Sources */ = {isa = PBXBuildFile; fileRef = C1A700000000000000000012 /* CLWidgetBattery.m */; };
+		C1A700000000000000000003 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = C1A700000000000000000017 /* Localizable.strings */; };
+		C1A700000000000000000004 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = C1A700000000000000000018 /* Localizable.strings */; };
+		C1A700000000000000000005 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18D455212B91A5BD0032EDE7 /* WidgetKit.framework */; };
+		C1A700000000000000000006 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18D455232B91A5BD0032EDE7 /* SwiftUI.framework */; };
+		C1A700000000000000000007 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1878864E2B5199EC00E48B28 /* UIKit.framework */; };
+		C1A700000000000000000008 /* IOKit.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 18C50C632B6CE41800793FA9 /* IOKit.tbd */; };
+		C1A700000000000000000009 /* ChargeLimiterWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = C1A700000000000000000019 /* ChargeLimiterWidget.appex */; };
+		C1A70000000000000000000A /* ChargeLimiterWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = C1A700000000000000000019 /* ChargeLimiterWidget.appex */; };
+		C1A70000000000000000000B /* ChargeLimiterWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = C1A700000000000000000019 /* ChargeLimiterWidget.appex */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C1A700000000000000000051 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				C1A700000000000000000009 /* ChargeLimiterWidget.appex in Embed App Extensions */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1A700000000000000000052 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				C1A70000000000000000000A /* ChargeLimiterWidget.appex in Embed App Extensions */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1A700000000000000000053 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				C1A70000000000000000000B /* ChargeLimiterWidget.appex in Embed App Extensions */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXContainerItemProxy section */
 		18E9C4BF2C8C34F500946CB8 /* PBXContainerItemProxy */ = {
@@ -150,6 +194,27 @@
 			proxyType = 1;
 			remoteGlobalIDString = 61D2678F0169433F85299562;
 			remoteInfo = ChargeLimiterDaemon_roothide;
+		};
+		C1A700000000000000000031 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 187886252B51976A00E48B28 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C1A700000000000000000061;
+			remoteInfo = ChargeLimiterWidget;
+		};
+		C1A700000000000000000032 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 187886252B51976A00E48B28 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C1A700000000000000000061;
+			remoteInfo = ChargeLimiterWidget;
+		};
+		C1A700000000000000000033 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 187886252B51976A00E48B28 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C1A700000000000000000061;
+			remoteInfo = ChargeLimiterWidget;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -221,6 +286,15 @@
 		3BA98F1EC30741B397797E29 /* ChargeLimiter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChargeLimiter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2FADB8D146704A7A9BD901DF /* ChargeLimiterDaemon_roothide.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChargeLimiterDaemon_roothide.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B77455885EC14D9A90EB554D /* Package_roothide */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Package_roothide; sourceTree = "<group>"; };
+		C1A700000000000000000011 /* ChargeLimiterWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChargeLimiterWidget.swift; sourceTree = "<group>"; };
+		C1A700000000000000000012 /* CLWidgetBattery.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CLWidgetBattery.m; sourceTree = "<group>"; };
+		C1A700000000000000000013 /* CLWidgetBattery.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CLWidgetBattery.h; sourceTree = "<group>"; };
+		C1A700000000000000000014 /* ChargeLimiterWidget-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ChargeLimiterWidget-Bridging-Header.h"; sourceTree = "<group>"; };
+		C1A700000000000000000015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C1A700000000000000000016 /* ChargeLimiterWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ChargeLimiterWidget.entitlements; sourceTree = "<group>"; };
+		C1A700000000000000000017 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = "en.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		C1A700000000000000000018 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		C1A700000000000000000019 /* ChargeLimiterWidget.appex */ = {isa = PBXFileReference; explicitFileType = wrapper.app-extension; includeInIndex = 0; path = ChargeLimiterWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -320,6 +394,17 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		C1A700000000000000000063 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C1A700000000000000000005 /* WidgetKit.framework in Frameworks */,
+				C1A700000000000000000006 /* SwiftUI.framework in Frameworks */,
+				C1A700000000000000000007 /* UIKit.framework in Frameworks */,
+				C1A700000000000000000008 /* IOKit.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -332,6 +417,7 @@
 				18497C5D2B541D6100A6C5E3 /* md-trollstore */,
 				181BA3A02B91BAB400CC07A6 /* md-trollstore-appex */,
 				1878862F2B51976A00E48B28 /* ChargeLimiter */,
+				C1A700000000000000000021 /* ChargeLimiterWidget */,
 				1878862E2B51976A00E48B28 /* Products */,
 				187886492B5199D800E48B28 /* Frameworks */,
 			);
@@ -346,6 +432,7 @@
 				18C123E42C8C08CB00FAAC6C /* ChargeLimiterDaemon_rootless.app */,
 				3BA98F1EC30741B397797E29 /* ChargeLimiter.app */,
 				2FADB8D146704A7A9BD901DF /* ChargeLimiterDaemon_roothide.app */,
+				C1A700000000000000000019 /* ChargeLimiterWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -444,6 +531,21 @@
 			path = "UIKit";
 			sourceTree = "<group>";
 		};
+		C1A700000000000000000021 /* ChargeLimiterWidget */ = {
+			isa = PBXGroup;
+			children = (
+				C1A700000000000000000011 /* ChargeLimiterWidget.swift */,
+				C1A700000000000000000012 /* CLWidgetBattery.m */,
+				C1A700000000000000000013 /* CLWidgetBattery.h */,
+				C1A700000000000000000014 /* ChargeLimiterWidget-Bridging-Header.h */,
+				C1A700000000000000000015 /* Info.plist */,
+				C1A700000000000000000016 /* ChargeLimiterWidget.entitlements */,
+				C1A700000000000000000017 /* Localizable.strings */,
+				C1A700000000000000000018 /* Localizable.strings */,
+			);
+			path = ChargeLimiterWidget;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -454,12 +556,14 @@
 				184EA9A32B7A373300D0981D /* Sources */,
 				184EA9A62B7A373300D0981D /* Frameworks */,
 				184EA9AE2B7A373300D0981D /* Resources */,
+				C1A700000000000000000052 /* Embed App Extensions */,
 				184EA9B32B7A373300D0981D /* ShellScript */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				18E9C4C22C8C350300946CB8 /* PBXTargetDependency */,
+				C1A700000000000000000042 /* PBXTargetDependency */,
 			);
 			name = ChargeLimiter_rootless;
 			productName = ChargeLimiter;
@@ -473,12 +577,14 @@
 				187886292B51976A00E48B28 /* Sources */,
 				1878862A2B51976A00E48B28 /* Frameworks */,
 				1878862B2B51976A00E48B28 /* Resources */,
+				C1A700000000000000000051 /* Embed App Extensions */,
 				18161F122B54ED46006C6C0F /* ShellScript */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				18E9C4C02C8C34F500946CB8 /* PBXTargetDependency */,
+				C1A700000000000000000041 /* PBXTargetDependency */,
 			);
 			name = ChargeLimiter;
 			productName = ChargeLimiter;
@@ -526,12 +632,14 @@
 				E54BFF1425BE423AB1A0FBC2 /* Sources */,
 				0CA84C3D90844203BC189171 /* Frameworks */,
 				22BCCE3D8D534434B4578EB5 /* Resources */,
+				C1A700000000000000000053 /* Embed App Extensions */,
 				3FC7F2F5A6AF41C79A697BCB /* ShellScript */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				16F9F2B3F37E4304B65A3028 /* PBXTargetDependency */,
+				C1A700000000000000000043 /* PBXTargetDependency */,
 			);
 			name = ChargeLimiter_roothide;
 			productName = ChargeLimiter;
@@ -555,6 +663,23 @@
 			productReference = 2FADB8D146704A7A9BD901DF /* ChargeLimiterDaemon_roothide.app */;
 			productType = "com.apple.product-type.application";
 		};
+		C1A700000000000000000061 /* ChargeLimiterWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C1A700000000000000000065 /* Build configuration list for PBXNativeTarget "ChargeLimiterWidget" */;
+			buildPhases = (
+				C1A700000000000000000062 /* Sources */,
+				C1A700000000000000000063 /* Frameworks */,
+				C1A700000000000000000064 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChargeLimiterWidget;
+			productName = ChargeLimiterWidget;
+			productReference = C1A700000000000000000019 /* ChargeLimiterWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -568,6 +693,9 @@
 					1878862C2B51976A00E48B28 = {
 						CreatedOnToolsVersion = 11.7;
 					};
+					C1A700000000000000000061 = {
+						CreatedOnToolsVersion = 16.0;
+					};
 				};
 			};
 			buildConfigurationList = 187886282B51976A00E48B28 /* Build configuration list for PBXProject "ChargeLimiter" */;
@@ -576,6 +704,7 @@
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
+				"zh-Hans",
 				Base,
 			);
 			mainGroup = 187886242B51976A00E48B28;
@@ -589,6 +718,7 @@
 				18C123C92C8C08CB00FAAC6C /* ChargeLimiterDaemon_rootless */,
 				1591BC04FC174D28A751EB15 /* ChargeLimiter_roothide */,
 				61D2678F0169433F85299562 /* ChargeLimiterDaemon_roothide */,
+				C1A700000000000000000061 /* ChargeLimiterWidget */,
 			);
 		};
 /* End PBXProject section */
@@ -630,6 +760,15 @@
 				1A6AAE58AC9F4AA68F31C4E4 /* Assets.xcassets in Resources */,
 				C4BA89D047CF472AA8463179 /* LaunchScreen.storyboard in Resources */,
 				72445C035A944F95B3FABEDE /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1A700000000000000000064 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C1A700000000000000000003 /* Localizable.strings in Resources */,
+				C1A700000000000000000004 /* Localizable.strings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -832,6 +971,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		C1A700000000000000000062 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C1A700000000000000000001 /* ChargeLimiterWidget.swift in Sources */,
+				C1A700000000000000000002 /* CLWidgetBattery.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -849,6 +997,21 @@
 			isa = PBXTargetDependency;
 			target = 61D2678F0169433F85299562 /* ChargeLimiterDaemon_roothide */;
 			targetProxy = 9E0CB4B82A774D6C87A74CD0 /* PBXContainerItemProxy */;
+		};
+		C1A700000000000000000041 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C1A700000000000000000061 /* ChargeLimiterWidget */;
+			targetProxy = C1A700000000000000000031 /* PBXContainerItemProxy */;
+		};
+		C1A700000000000000000042 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C1A700000000000000000061 /* ChargeLimiterWidget */;
+			targetProxy = C1A700000000000000000032 /* PBXContainerItemProxy */;
+		};
+		C1A700000000000000000043 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C1A700000000000000000061 /* ChargeLimiterWidget */;
+			targetProxy = C1A700000000000000000033 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -1649,6 +1812,82 @@
 			};
 			name = Release;
 		};
+		C1A700000000000000000066 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = (
+					arm64e,
+					arm64,
+				);
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_ENTITLEMENTS = ChargeLimiterWidget/ChargeLimiterWidget.entitlements;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ChargeLimiterWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.17.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chargelimiter.mod.widget;
+				PRODUCT_BUNDLE_PACKAGE_TYPE = APPL;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = ChargeLimiterWidget/ChargeLimiterWidget-Bridging-Header.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALID_ARCHS = (
+					arm64,
+					arm64e,
+				);
+			};
+			name = Debug;
+		};
+		C1A700000000000000000067 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = (
+					arm64e,
+					arm64,
+				);
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_ENTITLEMENTS = ChargeLimiterWidget/ChargeLimiterWidget.entitlements;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ChargeLimiterWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.17.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chargelimiter.mod.widget;
+				PRODUCT_BUNDLE_PACKAGE_TYPE = APPL;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = ChargeLimiterWidget/ChargeLimiterWidget-Bridging-Header.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALID_ARCHS = (
+					arm64,
+					arm64e,
+				);
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -1711,6 +1950,15 @@
 			buildConfigurations = (
 				21B9E50F8573493A85BC3BB6 /* Debug */,
 				5B5C72416FF846A5B1B88EC3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C1A700000000000000000065 /* Build configuration list for PBXNativeTarget "ChargeLimiterWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1A700000000000000000066 /* Debug */,
+				C1A700000000000000000067 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
